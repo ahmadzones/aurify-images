@@ -141,5 +141,28 @@
    "old format (no 'Last checked' + 'Sources checked')"
   ],
   "status": "pending"
+ },
+ "aurifytools.com/2026/06/thumbmagic-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/06/thumbmagic-review.html",
+  "last_attempt": "2026-11-28",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/07/phonedeck-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/07/phonedeck-review.html",
+  "last_attempt": "2026-11-28",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "invented person or story",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
  }
 }
