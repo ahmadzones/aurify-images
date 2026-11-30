@@ -197,5 +197,58 @@
    "old format (no 'Last checked' + 'Sources checked')"
   ],
   "status": "pending"
+ },
+ "aurifytools.com/2026/09/wzrd-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/09/wzrd-review.html",
+  "last_attempt": "2026-11-30",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "3 or more information gaps"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/09/vantage-ai-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/09/vantage-ai-review.html",
+  "last_attempt": "2026-11-30",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/06/photoshop-review.html": {
+  "url": "https://www.aurifytools.com/2026/06/photoshop-review.html",
+  "status": "done",
+  "attempts": 1,
+  "last_attempt": "2026-11-30",
+  "reasons": [
+   "first-person testing claims",
+   "invented person or story",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ]
+ },
+ "aurifytools.com/2026/06/vibe-motion-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/06/vibe-motion-review.html",
+  "last_attempt": "2026-11-30",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "invented person or story",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/06/moxie-docs-ai-review.html": {
+  "url": "https://www.aurifytools.com/2026/06/moxie-docs-ai-review.html",
+  "status": "done",
+  "attempts": 1,
+  "last_attempt": "2026-11-30",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ]
  }
 }
