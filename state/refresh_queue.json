@@ -9,7 +9,7 @@
    "Square Online: $0 became Free plan; paid from $30/month",
    "WooCommerce: $25–$350/month (hosting) became Free plan; paid from $2/year"
   ],
-  "detected": "2026-11-30"
+  "detected": "2026-12-01"
  },
  "https://www.aurifytools.com/2026/10/logic-pro-alternatives.html": {
   "url": "https://www.aurifytools.com/2026/10/logic-pro-alternatives.html",
@@ -19,11 +19,11 @@
    "Audacity: Free became Free (open-source)",
    "Cubase: Not listed became Free plan; paid from $179.99",
    "FL Studio: $99 became Free plan; paid from $99",
-   "GarageBand: Free became $5 one-time",
+   "GarageBand: Free became $6.99/month",
    "Pro Tools: $99/year (Artist) became Free plan; paid from $79/year",
    "Reaper: Not listed became $60 one-time"
   ],
-  "detected": "2026-11-30"
+  "detected": "2026-12-01"
  },
  "https://www.aurifytools.com/2026/10/convertkit-alternatives.html": {
   "url": "https://www.aurifytools.com/2026/10/convertkit-alternatives.html",
@@ -35,7 +35,7 @@
    "Mailchimp: $13.00/mo became Free plan; paid from $13/month",
    "MailerLite: $12/month became Free plan; paid from $12/month"
   ],
-  "detected": "2026-11-30"
+  "detected": "2026-12-01"
  },
  "https://www.aurifytools.com/2026/10/calendly-alternatives.html": {
   "url": "https://www.aurifytools.com/2026/10/calendly-alternatives.html",
@@ -47,18 +47,18 @@
    "SavvyCal: $10 /user/mo became Free plan; paid from $10/month per user",
    "YouCanBookMe: Free ($0 / month) became Free"
   ],
-  "detected": "2026-11-30"
+  "detected": "2026-12-01"
  },
  "https://www.aurifytools.com/2026/10/typeform-alternatives.html": {
   "url": "https://www.aurifytools.com/2026/10/typeform-alternatives.html",
   "changes": [
    "Fillout: Free became Free plan; paid from $15/month",
-   "Google Forms: $3.50 / user per month became Free plan; paid from $4.90",
+   "Google Forms: $3.50 / user per month became Free plan; paid from $5.60",
    "Jotform: Not found became Free plan; paid from $34/month",
    "Paperform: Free became Free plan; paid from $10/month",
    "SurveySparrow: $49 Per User / Month became Free plan; paid from $49/month per user",
    "Tally: Free became Free plan; paid from $24/month"
   ],
-  "detected": "2026-11-30"
+  "detected": "2026-12-01"
  }
 }
