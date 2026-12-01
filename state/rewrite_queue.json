@@ -1,8 +1,8 @@
 {
  "aurifytools.com/2026/09/the-101-plays-itself-review.html": {
-  "attempts": 2,
+  "attempts": 3,
   "url": "https://www.aurifytools.com/2026/09/the-101-plays-itself-review.html",
-  "last_attempt": "2026-11-24",
+  "last_attempt": "2026-12-01",
   "skip_reason": "official website not found or not verifiable",
   "reasons": [
    "first-person testing claims",
@@ -246,6 +246,60 @@
   "status": "done",
   "attempts": 1,
   "last_attempt": "2026-11-30",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ]
+ },
+ "aurifytools.com/2026/07/routerbase-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/07/routerbase-review.html",
+  "last_attempt": "2026-12-01",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "invented person or story",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/09/rubrik-ai-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/09/rubrik-ai-review.html",
+  "last_attempt": "2026-12-01",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/06/bieladev-ai-review.html": {
+  "url": "https://www.aurifytools.com/2026/06/bieladev-ai-review.html",
+  "status": "done",
+  "attempts": 1,
+  "last_attempt": "2026-12-01",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ]
+ },
+ "aurifytools.com/2026/06/pixlie-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/06/pixlie-review.html",
+  "last_attempt": "2026-12-01",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/06/himedia-ai-review.html": {
+  "url": "https://www.aurifytools.com/2026/06/himedia-ai-review.html",
+  "status": "done",
+  "attempts": 1,
+  "last_attempt": "2026-12-01",
   "reasons": [
    "first-person testing claims",
    "old format (no 'Last checked' + 'Sources checked')"
