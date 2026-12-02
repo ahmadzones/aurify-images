@@ -71,9 +71,9 @@
   ]
  },
  "aurifytools.com/2026/07/typeahead-2-0-review.html": {
-  "attempts": 1,
+  "attempts": 2,
   "url": "https://www.aurifytools.com/2026/07/typeahead-2-0-review.html",
-  "last_attempt": "2026-11-25",
+  "last_attempt": "2026-12-02",
   "skip_reason": "official website not found or not verifiable",
   "reasons": [
    "invented person or story",
@@ -304,5 +304,80 @@
    "first-person testing claims",
    "old format (no 'Last checked' + 'Sources checked')"
   ]
+ },
+ "aurifytools.com/2026/06/plansera-ai-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/06/plansera-ai-review.html",
+  "last_attempt": "2026-12-02",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/06/papermark-agents-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/06/papermark-agents-review.html",
+  "last_attempt": "2026-12-02",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/07/basedash-scim-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/07/basedash-scim-review.html",
+  "last_attempt": "2026-12-02",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "3 or more information gaps"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/07/conduit-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/07/conduit-review.html",
+  "last_attempt": "2026-12-02",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "3 or more information gaps"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/07/veme-ai-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/07/veme-ai-review.html",
+  "last_attempt": "2026-12-02",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "invented person or story",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/07/halo-by-scam-ai-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/07/halo-by-scam-ai-review.html",
+  "last_attempt": "2026-12-02",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/08/tandem-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/08/tandem-review.html",
+  "last_attempt": "2026-12-02",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
  }
 }
