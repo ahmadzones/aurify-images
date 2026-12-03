@@ -9,7 +9,7 @@
    "Square Online: $0 became Free plan; paid from $30/month",
    "WooCommerce: $25–$350/month (hosting) became Free plan; paid from $2/year"
   ],
-  "detected": "2026-12-02"
+  "detected": "2026-12-03"
  },
  "https://www.aurifytools.com/2026/10/logic-pro-alternatives.html": {
   "url": "https://www.aurifytools.com/2026/10/logic-pro-alternatives.html",
@@ -35,7 +35,7 @@
    "Mailchimp: $13.00/mo became Free plan; paid from $13/month",
    "MailerLite: $12/month became Free plan; paid from $12/month"
   ],
-  "detected": "2026-12-02"
+  "detected": "2026-12-03"
  },
  "https://www.aurifytools.com/2026/10/calendly-alternatives.html": {
   "url": "https://www.aurifytools.com/2026/10/calendly-alternatives.html",
@@ -47,18 +47,31 @@
    "SavvyCal: $10 /user/mo became Free plan; paid from $10/month per user",
    "YouCanBookMe: Free ($0 / month) became Free"
   ],
-  "detected": "2026-12-02"
+  "detected": "2026-12-03"
  },
  "https://www.aurifytools.com/2026/10/typeform-alternatives.html": {
   "url": "https://www.aurifytools.com/2026/10/typeform-alternatives.html",
   "changes": [
    "Fillout: Free became Free plan; paid from $15/month",
-   "Google Forms: $3.50 / user per month became Free plan; paid from $3.50",
+   "Google Forms: $3.50 / user per month became Free plan; paid from $5.60",
    "Jotform: Not found became Free plan; paid from $34/month",
    "Paperform: Free became Free plan; paid from $10/month",
    "SurveySparrow: $49 Per User / Month became Free plan; paid from $49/month per user",
    "Tally: Free became Free plan; paid from $24/month"
   ],
-  "detected": "2026-12-02"
+  "detected": "2026-12-03"
+ },
+ "https://www.aurifytools.com/2026/10/linktree-alternatives.html": {
+  "url": "https://www.aurifytools.com/2026/10/linktree-alternatives.html",
+  "changes": [
+   "the price of the tool itself changed from $6/month to Free plan; paid from $0.25",
+   "Beacons.ai: $30/month became Free plan; paid from $10,000",
+   "Campsite.bio: $7/month became Free plan; paid from $1.50/month",
+   "Milkshake: $2.99/month became Free plan; paid from US$2.99/month",
+   "Sked Link: $58/month became US$8/month",
+   "Taplink: $4/month became Free plan; paid from $4.00/month",
+   "bio.fm: Not found became Free"
+  ],
+  "detected": "2026-12-03"
  }
 }
