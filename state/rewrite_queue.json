@@ -435,5 +435,92 @@
    "old format (no 'Last checked' + 'Sources checked')"
   ],
   "status": "pending"
+ },
+ "aurifytools.com/2026/08/pdf-to-markdown-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/08/pdf-to-markdown-review.html",
+  "last_attempt": "2026-12-03",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/08/hexis-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/08/hexis-review.html",
+  "last_attempt": "2026-12-03",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "invented person or story",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/08/duckdisk-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/08/duckdisk-review.html",
+  "last_attempt": "2026-12-03",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/08/fiuto-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/08/fiuto-review.html",
+  "last_attempt": "2026-12-03",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/08/swipe-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/08/swipe-review.html",
+  "last_attempt": "2026-12-03",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/08/coachlingo-ai-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/08/coachlingo-ai-review.html",
+  "last_attempt": "2026-12-03",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/08/outcome-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/08/outcome-review.html",
+  "last_attempt": "2026-12-03",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/08/talvo-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/08/talvo-review.html",
+  "last_attempt": "2026-12-03",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "invented person or story",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
  }
 }
