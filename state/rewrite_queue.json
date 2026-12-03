@@ -522,5 +522,92 @@
    "old format (no 'Last checked' + 'Sources checked')"
   ],
   "status": "pending"
+ },
+ "aurifytools.com/2026/08/kineo-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/08/kineo-review.html",
+  "last_attempt": "2026-12-03",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/08/taku-ai-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/08/taku-ai-review.html",
+  "last_attempt": "2026-12-03",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "invented person or story",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/09/glmimage-ai-scientific-illustration.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/09/glmimage-ai-scientific-illustration.html",
+  "last_attempt": "2026-12-03",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/09/project-feed-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/09/project-feed-review.html",
+  "last_attempt": "2026-12-03",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/09/ever-beyond-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/09/ever-beyond-review.html",
+  "last_attempt": "2026-12-03",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "invented person or story",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/09/bibimba-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/09/bibimba-review.html",
+  "last_attempt": "2026-12-03",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/09/remio-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/09/remio-review.html",
+  "last_attempt": "2026-12-03",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/09/intellagents-io-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/09/intellagents-io-review.html",
+  "last_attempt": "2026-12-03",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
  }
 }
