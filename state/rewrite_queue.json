@@ -673,5 +673,91 @@
    "old format (no 'Last checked' + 'Sources checked')"
   ],
   "status": "pending"
+ },
+ "aurifytools.com/2026/10/parentmate-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/10/parentmate-review.html",
+  "last_attempt": "2026-12-04",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/10/pilot5-legal-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/10/pilot5-legal-review.html",
+  "last_attempt": "2026-12-04",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "invented person or story",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/10/invofox-self-serve-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/10/invofox-self-serve-review.html",
+  "last_attempt": "2026-12-04",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/10/red-hat-ai-enterprise-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/10/red-hat-ai-enterprise-review.html",
+  "last_attempt": "2026-12-04",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/10/noteworthy-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/10/noteworthy-review.html",
+  "last_attempt": "2026-12-04",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "invented person or story",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/10/iphone-use-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/10/iphone-use-review.html",
+  "last_attempt": "2026-12-04",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/10/apexapi-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/10/apexapi-review.html",
+  "last_attempt": "2026-12-04",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/10/strac-comply-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/10/strac-comply-review.html",
+  "last_attempt": "2026-12-04",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
  }
 }
