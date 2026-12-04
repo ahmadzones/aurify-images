@@ -844,5 +844,23 @@
    "3 or more information gaps"
   ],
   "status": "pending"
+ },
+ "aurifytools.com/2026/10/3ds-max-alternatives.html": {
+  "url": "https://www.aurifytools.com/2026/10/3ds-max-alternatives.html",
+  "status": "done",
+  "attempts": 1,
+  "last_attempt": "2026-12-04",
+  "reasons": [
+   "3 or more information gaps"
+  ]
+ },
+ "aurifytools.com/2026/10/linktree-alternatives.html": {
+  "url": "https://www.aurifytools.com/2026/10/linktree-alternatives.html",
+  "status": "done",
+  "attempts": 1,
+  "last_attempt": "2026-12-04",
+  "reasons": [
+   "3 or more information gaps"
+  ]
  }
 }
