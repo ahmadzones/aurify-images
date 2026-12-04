@@ -1,0 +1,102 @@
+{
+ "kind": "alternatives",
+ "tool": "3ds Max",
+ "official_url": "https://www.autodesk.com/products/3ds-max/overview",
+ "checked_date": "December 4, 2026",
+ "main_pricing": {
+  "status": "freemium",
+  "display": "Free plan; paid from $108",
+  "free_plan": true,
+  "free_plan_label": "Yes",
+  "price_value": 108.0,
+  "price_text": "$108"
+ },
+ "alternatives": [
+  {
+   "name": "Cinema 4D",
+   "official_url": "https://www.maxon.net/en/cinema-4d",
+   "pricing_text": "Included with the platform",
+   "free_plan": "Free trial",
+   "pricing": {
+    "status": "included",
+    "display": "Included with the platform",
+    "free_plan": false,
+    "free_plan_label": "Free trial",
+    "price_value": null,
+    "price_text": ""
+   }
+  },
+  {
+   "name": "Maya",
+   "official_url": "https://www.autodesk.com/products/maya/overview",
+   "pricing_text": "Free plan; paid from $108",
+   "free_plan": "Yes",
+   "pricing": {
+    "status": "freemium",
+    "display": "Free plan; paid from $108",
+    "free_plan": true,
+    "free_plan_label": "Yes",
+    "price_value": 108.0,
+    "price_text": "$108"
+   }
+  },
+  {
+   "name": "Houdini",
+   "official_url": "https://www.sidefx.com",
+   "pricing_text": "Free plan; paid from $100/year",
+   "free_plan": "Yes",
+   "pricing": {
+    "status": "freemium",
+    "display": "Free plan; paid from $100/year",
+    "free_plan": true,
+    "free_plan_label": "Yes",
+    "price_value": 100.0,
+    "price_text": "$100/year"
+   }
+  },
+  {
+   "name": "ZBrush",
+   "official_url": "https://www.maxon.net/en/zbrush",
+   "pricing_text": "Included with the platform",
+   "free_plan": "Free trial",
+   "pricing": {
+    "status": "included",
+    "display": "Included with the platform",
+    "free_plan": false,
+    "free_plan_label": "Free trial",
+    "price_value": null,
+    "price_text": ""
+   }
+  },
+  {
+   "name": "Rhino 3D",
+   "official_url": "https://www.rhino3d.com",
+   "pricing_text": "Free plan; paid from US$95",
+   "free_plan": "Yes",
+   "pricing": {
+    "status": "freemium",
+    "display": "Free plan; paid from US$95",
+    "free_plan": true,
+    "free_plan_label": "Yes",
+    "price_value": 95.0,
+    "price_text": "US$95"
+   }
+  },
+  {
+   "name": "SketchUp",
+   "official_url": "https://sketchup.trimble.com/en",
+   "pricing_text": "Free plan; paid from $30/year per user",
+   "free_plan": "Yes",
+   "pricing": {
+    "status": "freemium",
+    "display": "Free plan; paid from $30/year per user",
+    "free_plan": true,
+    "free_plan_label": "Yes",
+    "price_value": 30.0,
+    "price_text": "$30/year per user"
+   }
+  }
+ ],
+ "saved": "2026-12-04",
+ "post_url": "https://www.aurifytools.com/2026/10/3ds-max-alternatives.html"
+}
