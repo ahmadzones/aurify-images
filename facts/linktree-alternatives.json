@@ -1,0 +1,102 @@
+{
+ "kind": "alternatives",
+ "tool": "Linktree",
+ "official_url": "https://linktr.ee",
+ "checked_date": "December 4, 2026",
+ "main_pricing": {
+  "status": "freemium",
+  "display": "Free plan; paid from $0.25",
+  "free_plan": true,
+  "free_plan_label": "Yes",
+  "price_value": 0.25,
+  "price_text": "$0.25"
+ },
+ "alternatives": [
+  {
+   "name": "Bio.fm",
+   "official_url": "https://bio.fm",
+   "pricing_text": "Free",
+   "free_plan": "Yes",
+   "pricing": {
+    "status": "free",
+    "display": "Free",
+    "free_plan": true,
+    "free_plan_label": "Yes",
+    "price_value": null,
+    "price_text": ""
+   }
+  },
+  {
+   "name": "Flowpage",
+   "official_url": "https://www.flowcode.com/product/flowhubs",
+   "pricing_text": "Free plan; paid from $25/month",
+   "free_plan": "Yes",
+   "pricing": {
+    "status": "freemium",
+    "display": "Free plan; paid from $25/month",
+    "free_plan": true,
+    "free_plan_label": "Yes",
+    "price_value": 25.0,
+    "price_text": "$25/month"
+   }
+  },
+  {
+   "name": "Lnk.Bio",
+   "official_url": "https://lnk.bio",
+   "pricing_text": "Free plan; paid from $2/month",
+   "free_plan": "Yes",
+   "pricing": {
+    "status": "freemium",
+    "display": "Free plan; paid from $2/month",
+    "free_plan": true,
+    "free_plan_label": "Yes",
+    "price_value": 2.0,
+    "price_text": "$2/month"
+   }
+  },
+  {
+   "name": "About.me",
+   "official_url": "https://about.me",
+   "pricing_text": "Free plan; paid from $5/month",
+   "free_plan": "Yes",
+   "pricing": {
+    "status": "freemium",
+    "display": "Free plan; paid from $5/month",
+    "free_plan": true,
+    "free_plan_label": "Yes",
+    "price_value": 5.0,
+    "price_text": "$5/month"
+   }
+  },
+  {
+   "name": "ContactInBio",
+   "official_url": "https://contactinbio.com",
+   "pricing_text": "Free plan; paid from $2.6/month",
+   "free_plan": "Yes",
+   "pricing": {
+    "status": "freemium",
+    "display": "Free plan; paid from $2.6/month",
+    "free_plan": true,
+    "free_plan_label": "Yes",
+    "price_value": 2.6,
+    "price_text": "$2.6/month"
+   }
+  },
+  {
+   "name": "Milkshake",
+   "official_url": "https://milkshake.app",
+   "pricing_text": "Free plan; paid from US$2.99/month",
+   "free_plan": "Yes",
+   "pricing": {
+    "status": "freemium",
+    "display": "Free plan; paid from US$2.99/month",
+    "free_plan": true,
+    "free_plan_label": "Yes",
+    "price_value": 2.99,
+    "price_text": "US$2.99/month"
+   }
+  }
+ ],
+ "saved": "2026-12-04",
+ "post_url": "https://www.aurifytools.com/2026/10/linktree-alternatives.html"
+}
