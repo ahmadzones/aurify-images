@@ -31,9 +31,9 @@
   "status": "pending"
  },
  "aurifytools.com/2026/08/clears-review.html": {
-  "attempts": 2,
+  "attempts": 3,
   "url": "https://www.aurifytools.com/2026/08/clears-review.html",
-  "last_attempt": "2026-11-27",
+  "last_attempt": "2026-12-04",
   "skip_reason": "official website not found or not verifiable",
   "reasons": [
    "3 or more information gaps"
@@ -102,9 +102,9 @@
   "status": "pending"
  },
  "aurifytools.com/2026/06/tine-review_0927132709.html": {
-  "attempts": 1,
+  "attempts": 2,
   "url": "https://www.aurifytools.com/2026/06/tine-review_0927132709.html",
-  "last_attempt": "2026-11-27",
+  "last_attempt": "2026-12-04",
   "skip_reason": "official website not found or not verifiable",
   "reasons": [
    "first-person testing claims",
@@ -606,6 +606,70 @@
   "last_attempt": "2026-12-03",
   "skip_reason": "official website not found or not verifiable",
   "reasons": [
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/09/lobehub-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/09/lobehub-review.html",
+  "last_attempt": "2026-12-04",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/09/campfire-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/09/campfire-review.html",
+  "last_attempt": "2026-12-04",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/09/zumbo-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/09/zumbo-review.html",
+  "last_attempt": "2026-12-04",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/10/ai-agents-hostinger-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/10/ai-agents-hostinger-review.html",
+  "last_attempt": "2026-12-04",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "invented person or story",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/10/never-boring-ai-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/10/never-boring-ai-review.html",
+  "last_attempt": "2026-12-04",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
+   "old format (no 'Last checked' + 'Sources checked')"
+  ],
+  "status": "pending"
+ },
+ "aurifytools.com/2026/10/kilo-review.html": {
+  "attempts": 1,
+  "url": "https://www.aurifytools.com/2026/10/kilo-review.html",
+  "last_attempt": "2026-12-04",
+  "skip_reason": "official website not found or not verifiable",
+  "reasons": [
+   "first-person testing claims",
    "old format (no 'Last checked' + 'Sources checked')"
   ],
   "status": "pending"
