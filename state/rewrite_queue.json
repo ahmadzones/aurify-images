@@ -51,9 +51,9 @@
   "status": "pending"
  },
  "aurifytools.com/2026/06/nanocorp-review.html": {
-  "attempts": 2,
+  "attempts": 3,
   "url": "https://www.aurifytools.com/2026/06/nanocorp-review.html",
-  "last_attempt": "2026-11-29",
+  "last_attempt": "2026-12-06",
   "skip_reason": "official website not found or not verifiable",
   "reasons": [
    "first-person testing claims",
@@ -166,9 +166,9 @@
   "status": "pending"
  },
  "aurifytools.com/2026/06/clear-cortex-review.html": {
-  "attempts": 1,
+  "attempts": 2,
   "url": "https://www.aurifytools.com/2026/06/clear-cortex-review.html",
-  "last_attempt": "2026-11-29",
+  "last_attempt": "2026-12-06",
   "skip_reason": "official website not found or not verifiable",
   "reasons": [
    "first-person testing claims",
