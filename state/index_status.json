@@ -22,5 +22,13 @@
   "indexed": 30,
   "blocked": 7,
   "crawled_not_indexed": 1
+ },
+ "2026-12-07": {
+  "discovered": 42,
+  "unknown_to_google": 9,
+  "redirect": 16,
+  "indexed": 30,
+  "blocked": 3,
+  "crawled_not_indexed": 1
  }
 }
