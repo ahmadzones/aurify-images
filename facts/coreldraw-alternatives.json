@@ -1,29 +1,33 @@
 {
  "kind": "alternatives",
  "tool": "CorelDRAW",
- "official_url": "https://www.coreldraw.com/en/",
+ "official_url": "https://www.coreldraw.com/en/product/coreldraw/",
  "checked_date": "December 7, 2026",
+ "evidence": "free of charge",
+ "source_url": "https://www.coreldraw.com/en/product/coreldraw/",
  "main_pricing": {
   "status": "free",
   "display": "Free",
   "free_plan": true,
   "free_plan_label": "Yes",
   "price_value": null,
-  "price_text": ""
+  "price_text": "",
+  "evidence": "free of charge"
  },
  "alternatives": [
   {
    "name": "Adobe Illustrator",
    "official_url": "https://www.adobe.com/products/illustrator.html",
-   "pricing_text": "Free plan; paid from US$9.99/month",
+   "pricing_text": "Free plan; paid from US$69.99/month (Business)",
    "free_plan": "Yes",
    "pricing": {
     "status": "freemium",
-    "display": "Free plan; paid from US$9.99/month",
+    "display": "Free plan; paid from US$69.99/month (Business)",
     "free_plan": true,
     "free_plan_label": "Yes",
-    "price_value": 9.99,
-    "price_text": "US$9.99/month"
+    "price_value": 69.99,
+    "price_text": "US$69.99/month",
+    "evidence": "for free"
    }
   },
   {
@@ -37,7 +41,8 @@
     "free_plan": true,
     "free_plan_label": "Yes",
     "price_value": null,
-    "price_text": ""
+    "price_text": "",
+    "evidence": "Free and Open Source"
    }
   },
   {
@@ -51,26 +56,13 @@
     "free_plan": true,
     "free_plan_label": "Yes",
     "price_value": null,
-    "price_text": ""
+    "price_text": "",
+    "evidence": "for free"
    }
   },
   {
    "name": "Vectr",
    "official_url": "https://vectr.com",
-   "pricing_text": "Free plan; paid from $1.99/month",
-   "free_plan": "Yes",
-   "pricing": {
-    "status": "freemium",
-    "display": "Free plan; paid from $1.99/month",
-    "free_plan": true,
-    "free_plan_label": "Yes",
-    "price_value": 1.99,
-    "price_text": "$1.99/month"
-   }
-  },
-  {
-   "name": "Figma",
-   "official_url": "https://www.figma.com",
    "pricing_text": "Free",
    "free_plan": "Yes",
    "pricing": {
@@ -79,21 +71,38 @@
     "free_plan": true,
     "free_plan_label": "Yes",
     "price_value": null,
-    "price_text": ""
+    "price_text": "",
+    "evidence": "free to use"
    }
   },
   {
    "name": "Amadine",
    "official_url": "https://amadine.com",
-   "pricing_text": "Free plan; paid from $29.99 one-time",
+   "pricing_text": "$29.99 one-time",
+   "free_plan": "Not listed",
+   "pricing": {
+    "status": "paid",
+    "display": "$29.99 one-time",
+    "free_plan": false,
+    "free_plan_label": "Not listed",
+    "price_value": 29.99,
+    "price_text": "$29.99 one-time",
+    "evidence": "For Mac Single user lifetime license $29.99 Buy Now For Mac: Family License Five seat lifetime license Save 67%"
+   }
+  },
+  {
+   "name": "Xara Designer Pro+",
+   "official_url": "https://www.xara.com",
+   "pricing_text": "Free plan; paid from $12/month (teams)",
    "free_plan": "Yes",
    "pricing": {
     "status": "freemium",
-    "display": "Free plan; paid from $29.99 one-time",
+    "display": "Free plan; paid from $12/month (teams)",
     "free_plan": true,
     "free_plan_label": "Yes",
-    "price_value": 29.99,
-    "price_text": "$29.99 one-time"
+    "price_value": 12.0,
+    "price_text": "$12/month",
+    "evidence": "Free plan"
    }
   }
  ],
