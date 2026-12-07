@@ -2,7 +2,7 @@
  "kind": "alternatives",
  "tool": "CorelDRAW",
  "official_url": "https://www.coreldraw.com/en/",
- "checked_date": "November 28, 2026",
+ "checked_date": "December 7, 2026",
  "main_pricing": {
   "status": "free",
   "display": "Free",
@@ -55,17 +55,17 @@
    }
   },
   {
-   "name": "Linearity Curve (formerly Vectornator)",
-   "official_url": "https://www.linearity.io/curve/",
-   "pricing_text": "Free plan; paid from $8/month",
+   "name": "Vectr",
+   "official_url": "https://vectr.com",
+   "pricing_text": "Free plan; paid from $1.99/month",
    "free_plan": "Yes",
    "pricing": {
     "status": "freemium",
-    "display": "Free plan; paid from $8/month",
+    "display": "Free plan; paid from $1.99/month",
     "free_plan": true,
     "free_plan_label": "Yes",
-    "price_value": 8.0,
-    "price_text": "$8/month"
+    "price_value": 1.99,
+    "price_text": "$1.99/month"
    }
   },
   {
@@ -83,20 +83,20 @@
    }
   },
   {
-   "name": "Sketch",
-   "official_url": "https://www.sketch.com",
-   "pricing_text": "Free plan; paid from $12/month per editor",
+   "name": "Amadine",
+   "official_url": "https://amadine.com",
+   "pricing_text": "Free plan; paid from $29.99 one-time",
    "free_plan": "Yes",
    "pricing": {
     "status": "freemium",
-    "display": "Free plan; paid from $12/month per editor",
+    "display": "Free plan; paid from $29.99 one-time",
     "free_plan": true,
     "free_plan_label": "Yes",
-    "price_value": 12.0,
-    "price_text": "$12/month per editor"
+    "price_value": 29.99,
+    "price_text": "$29.99 one-time"
    }
   }
  ],
- "saved": "2026-11-28",
+ "saved": "2026-12-07",
  "post_url": "https://www.aurifytools.com/2026/11/coreldraw-alternatives.html"
 }
