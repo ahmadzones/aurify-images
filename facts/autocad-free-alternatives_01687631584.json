@@ -1,29 +1,33 @@
 {
  "kind": "alternatives",
  "tool": "AutoCAD",
- "official_url": "https://www.autodesk.com/products/autocad/overview",
- "checked_date": "November 18, 2026",
+ "official_url": "https://www.autodesk.com/products/autocad/buy",
+ "checked_date": "2026-12-08",
+ "evidence": "Autodesk official buy page, 2026-12-08: annual subscription $2,095, monthly subscription $260; 30-day trial; free access only for eligible students and educators; no general free plan.",
+ "source_url": "https://www.autodesk.com/products/autocad/buy",
  "main_pricing": {
-  "status": "freemium",
-  "display": "Free plan; paid from $175/month",
-  "free_plan": true,
-  "free_plan_label": "Yes",
-  "price_value": 175.0,
-  "price_text": "$175/month"
+  "status": "paid",
+  "display": "$260/month or $2,095/year",
+  "free_plan": "No",
+  "free_plan_label": "No",
+  "price_value": 260.0,
+  "price_text": "$260/month or $2,095/year",
+  "evidence": "Autodesk official buy page, 2026-12-08: annual subscription $2,095, monthly subscription $260; 30-day trial; free access only for eligible students and educators; no general free plan."
  },
  "alternatives": [
   {
    "name": "BricsCAD",
    "official_url": "https://bricscad.octave.com/bricscad",
-   "pricing_text": "Free plan; paid from €330 one-time",
+   "pricing_text": "Free plan; paid from €330/year (Lite)",
    "free_plan": "Yes",
    "pricing": {
     "status": "freemium",
-    "display": "Free plan; paid from €330 one-time",
-    "free_plan": true,
+    "display": "Free plan; paid from €330/year (Lite)",
+    "free_plan": "Yes",
     "free_plan_label": "Yes",
     "price_value": 330.0,
-    "price_text": "€330 one-time"
+    "price_text": "€330/year (Lite)",
+    "evidence": "Official BricsCAD pricing page, 2026-12-08: Lite €330/year regular (€280 Cyber-season sale until 11 Dec 2026), Pro €710/year, Mechanical €998/year. €848 is the Mechanical sale price, not Pro."
    }
   },
   {
@@ -34,10 +38,11 @@
    "pricing": {
     "status": "freemium",
     "display": "Free plan; paid from $299/year",
-    "free_plan": true,
+    "free_plan": "Yes",
     "free_plan_label": "Yes",
     "price_value": 299.0,
-    "price_text": "$299/year"
+    "price_text": "$299/year",
+    "evidence": "As published in the post; not re-verified by this fix."
    }
   },
   {
@@ -48,10 +53,11 @@
    "pricing": {
     "status": "paid",
     "display": "€5 one-time",
-    "free_plan": false,
+    "free_plan": "Open-source edition",
     "free_plan_label": "Open-source edition",
     "price_value": 5.0,
-    "price_text": "€5 one-time"
+    "price_text": "€5 one-time",
+    "evidence": "As published in the post; not re-verified by this fix."
    }
   },
   {
@@ -61,11 +67,12 @@
    "free_plan": "Yes",
    "pricing": {
     "status": "free",
-    "display": "Free (open-source)",
-    "free_plan": true,
+    "display": "Free",
+    "free_plan": "Yes",
     "free_plan_label": "Yes",
-    "price_value": null,
-    "price_text": ""
+    "price_value": 0.0,
+    "price_text": "Free",
+    "evidence": "As published in the post; not re-verified by this fix."
    }
   },
   {
@@ -76,10 +83,11 @@
    "pricing": {
     "status": "paid",
     "display": "$37.00 one-time",
-    "free_plan": false,
+    "free_plan": "Open-source edition",
     "free_plan_label": "Open-source edition",
     "price_value": 37.0,
-    "price_text": "$37.00 one-time"
+    "price_text": "$37.00 one-time",
+    "evidence": "As published in the post; not re-verified by this fix."
    }
   },
   {
@@ -90,13 +98,14 @@
    "pricing": {
     "status": "free",
     "display": "Free",
-    "free_plan": true,
+    "free_plan": "Yes",
     "free_plan_label": "Yes",
-    "price_value": null,
-    "price_text": ""
+    "price_value": 0.0,
+    "price_text": "Free",
+    "evidence": "As published in the post; not re-verified by this fix. The 8 Dec 2026 refresh could not re-open the SolidWorks page (timeout) — its 'Free' claim still needs a check."
    }
   }
  ],
- "saved": "2026-11-18",
+ "saved": "2026-12-08",
  "post_url": "https://www.aurifytools.com/2026/06/autocad-free-alternatives_01687631584.html"
 }
