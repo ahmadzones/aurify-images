@@ -252,9 +252,9 @@
   ]
  },
  "aurifytools.com/2026/07/routerbase-review.html": {
-  "attempts": 1,
+  "attempts": 2,
   "url": "https://www.aurifytools.com/2026/07/routerbase-review.html",
-  "last_attempt": "2026-12-01",
+  "last_attempt": "2026-12-08",
   "skip_reason": "official website not found or not verifiable",
   "reasons": [
    "first-person testing claims",
@@ -264,9 +264,9 @@
   "status": "pending"
  },
  "aurifytools.com/2026/09/rubrik-ai-review.html": {
-  "attempts": 1,
+  "attempts": 2,
   "url": "https://www.aurifytools.com/2026/09/rubrik-ai-review.html",
-  "last_attempt": "2026-12-01",
+  "last_attempt": "2026-12-08",
   "skip_reason": "official website not found or not verifiable",
   "reasons": [
    "first-person testing claims",
@@ -285,9 +285,9 @@
   ]
  },
  "aurifytools.com/2026/06/pixlie-review.html": {
-  "attempts": 1,
+  "attempts": 2,
   "url": "https://www.aurifytools.com/2026/06/pixlie-review.html",
-  "last_attempt": "2026-12-01",
+  "last_attempt": "2026-12-08",
   "skip_reason": "official website not found or not verifiable",
   "reasons": [
    "first-person testing claims",
