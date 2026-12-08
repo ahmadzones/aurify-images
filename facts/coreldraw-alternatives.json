@@ -2,32 +2,32 @@
  "kind": "alternatives",
  "tool": "CorelDRAW",
  "official_url": "https://www.coreldraw.com/en/product/coreldraw/",
- "checked_date": "December 7, 2026",
- "evidence": "free of charge",
+ "checked_date": "December 8, 2026",
+ "evidence": "Corel official announcement 2026-09-15: Subscription $269/year; one-time purchase $549.",
  "source_url": "https://www.coreldraw.com/en/product/coreldraw/",
  "main_pricing": {
-  "status": "free",
-  "display": "Free",
-  "free_plan": true,
-  "free_plan_label": "Yes",
-  "price_value": null,
-  "price_text": "",
-  "evidence": "free of charge"
+  "status": "paid",
+  "display": "$269/year or $549 one-time",
+  "free_plan": false,
+  "free_plan_label": "Free trial",
+  "price_value": 269.0,
+  "price_text": "$269/year or $549 one-time",
+  "evidence": "Corel official announcement 2026-09-15: Subscription $269/year; one-time purchase $549."
  },
  "alternatives": [
   {
    "name": "Adobe Illustrator",
    "official_url": "https://www.adobe.com/products/illustrator.html",
-   "pricing_text": "Free plan; paid from US$69.99/month (Business)",
-   "free_plan": "Yes",
+   "pricing_text": "US$22.99/month",
+   "free_plan": "Free trial",
    "pricing": {
-    "status": "freemium",
-    "display": "Free plan; paid from US$69.99/month (Business)",
-    "free_plan": true,
-    "free_plan_label": "Yes",
-    "price_value": 69.99,
-    "price_text": "US$69.99/month",
-    "evidence": "for free"
+    "status": "paid",
+    "display": "US$22.99/month",
+    "free_plan": false,
+    "free_plan_label": "Free trial",
+    "price_value": 22.99,
+    "price_text": "US$22.99/month",
+    "evidence": "Adobe Illustrator product page: Illustrator US$22.99/mo, annual billed monthly; 7-day free trial, then US$22.99/mo. Regular single-app price (a first-year promo"
    }
   },
   {
@@ -91,7 +91,7 @@
    }
   },
   {
-   "name": "Xara Designer Pro+",
+   "name": "Xara Designer Pro",
    "official_url": "https://www.xara.com",
    "pricing_text": "Free plan; paid from $12/month (teams)",
    "free_plan": "Yes",
@@ -106,6 +106,6 @@
    }
   }
  ],
- "saved": "2026-12-07",
+ "saved": "2026-12-08",
  "post_url": "https://www.aurifytools.com/2026/11/coreldraw-alternatives.html"
 }
