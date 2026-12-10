@@ -71,9 +71,9 @@
   ]
  },
  "aurifytools.com/2026/07/typeahead-2-0-review.html": {
-  "attempts": 2,
+  "attempts": 3,
   "url": "https://www.aurifytools.com/2026/07/typeahead-2-0-review.html",
-  "last_attempt": "2026-12-02",
+  "last_attempt": "2026-12-10",
   "skip_reason": "official website not found or not verifiable",
   "reasons": [
    "invented person or story",
@@ -92,9 +92,9 @@
   "status": "pending"
  },
  "aurifytools.com/2026/09/dev-tv-review.html": {
-  "attempts": 2,
+  "attempts": 3,
   "url": "https://www.aurifytools.com/2026/09/dev-tv-review.html",
-  "last_attempt": "2026-12-03",
+  "last_attempt": "2026-12-10",
   "skip_reason": "official website not found or not verifiable",
   "reasons": [
    "old format (no 'Last checked' + 'Sources checked')"
