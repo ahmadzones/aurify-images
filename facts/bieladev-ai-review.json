@@ -2,15 +2,18 @@
  "kind": "guide",
  "tool": "Biela.dev",
  "official_url": "https://biela.dev",
- "checked_date": "December 1, 2026",
+ "checked_date": "December 11, 2026",
+ "evidence": "free plan",
+ "source_url": "https://biela.dev",
  "pricing": {
   "status": "freemium",
-  "display": "Free plan; paid from $29/month",
+  "display": "Free plan; paid from $29/month (Creator)",
   "free_plan": true,
   "free_plan_label": "Yes",
   "price_value": 29.0,
-  "price_text": "$29/month"
+  "price_text": "$29/month",
+  "evidence": "free plan"
  },
- "saved": "2026-12-01",
+ "saved": "2026-12-11",
  "post_url": "https://www.aurifytools.com/2026/06/bieladev-ai-review.html"
 }
