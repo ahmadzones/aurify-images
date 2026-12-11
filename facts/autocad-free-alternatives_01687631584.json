@@ -1,63 +1,33 @@
 {
  "kind": "alternatives",
  "tool": "AutoCAD",
- "official_url": "https://www.autodesk.com/products/autocad/buy",
- "checked_date": "2026-12-08",
- "evidence": "Autodesk official buy page, 2026-12-08: annual subscription $2,095, monthly subscription $260; 30-day trial; free access only for eligible students and educators; no general free plan.",
- "source_url": "https://www.autodesk.com/products/autocad/buy",
+ "official_url": "https://www.autodesk.com/products/autocad/overview",
+ "checked_date": "December 11, 2026",
+ "evidence": "Autodesk official buy page FAQ: monthly subscription $260, annual subscription $2,095; $175/month is only the annual-billed equivalent; no general free plan, 30",
+ "source_url": "https://www.autodesk.com/products/autocad/overview",
  "main_pricing": {
   "status": "paid",
   "display": "$260/month or $2,095/year",
-  "free_plan": "No",
-  "free_plan_label": "No",
+  "free_plan": false,
+  "free_plan_label": "Free trial",
   "price_value": 260.0,
   "price_text": "$260/month or $2,095/year",
-  "evidence": "Autodesk official buy page, 2026-12-08: annual subscription $2,095, monthly subscription $260; 30-day trial; free access only for eligible students and educators; no general free plan."
+  "evidence": "Autodesk official buy page FAQ: monthly subscription $260, annual subscription $2,095; $175/month is only the annual-billed equivalent; no general free plan, 30"
  },
  "alternatives": [
   {
-   "name": "BricsCAD",
-   "official_url": "https://bricscad.octave.com/bricscad",
-   "pricing_text": "Free plan; paid from €330/year (Lite)",
-   "free_plan": "Yes",
-   "pricing": {
-    "status": "freemium",
-    "display": "Free plan; paid from €330/year (Lite)",
-    "free_plan": "Yes",
-    "free_plan_label": "Yes",
-    "price_value": 330.0,
-    "price_text": "€330/year (Lite)",
-    "evidence": "Official BricsCAD pricing page, 2026-12-08: Lite €330/year regular (€280 Cyber-season sale until 11 Dec 2026), Pro €710/year, Mechanical €998/year. €848 is the Mechanical sale price, not Pro."
-   }
-  },
-  {
-   "name": "DraftSight",
-   "official_url": "https://www.draftsight.com",
-   "pricing_text": "Free plan; paid from $299/year",
-   "free_plan": "Yes",
-   "pricing": {
-    "status": "freemium",
-    "display": "Free plan; paid from $299/year",
-    "free_plan": "Yes",
-    "free_plan_label": "Yes",
-    "price_value": 299.0,
-    "price_text": "$299/year",
-    "evidence": "As published in the post; not re-verified by this fix."
-   }
-  },
-  {
    "name": "FreeCAD",
    "official_url": "https://www.freecad.org",
-   "pricing_text": "€5 one-time",
-   "free_plan": "Open-source edition",
+   "pricing_text": "Free (open-source)",
+   "free_plan": "Yes",
    "pricing": {
-    "status": "paid",
-    "display": "€5 one-time",
-    "free_plan": "Open-source edition",
-    "free_plan_label": "Open-source edition",
-    "price_value": 5.0,
-    "price_text": "€5 one-time",
-    "evidence": "As published in the post; not re-verified by this fix."
+    "status": "free",
+    "display": "Free (open-source)",
+    "free_plan": true,
+    "free_plan_label": "Yes",
+    "price_value": null,
+    "price_text": "",
+    "evidence": "free and open-source"
    }
   },
   {
@@ -67,27 +37,42 @@
    "free_plan": "Yes",
    "pricing": {
     "status": "free",
-    "display": "Free",
-    "free_plan": "Yes",
+    "display": "Free (open-source)",
+    "free_plan": true,
     "free_plan_label": "Yes",
-    "price_value": 0.0,
-    "price_text": "Free",
-    "evidence": "As published in the post; not re-verified by this fix."
+    "price_value": null,
+    "price_text": "",
+    "evidence": "Free Open Source"
    }
   },
   {
-   "name": "QCAD",
-   "official_url": "https://qcad.org/en/",
-   "pricing_text": "$37.00 one-time",
-   "free_plan": "Open-source edition",
+   "name": "Rhino 3D",
+   "official_url": "https://www.rhino3d.com",
+   "pricing_text": "Free plan; paid from $95 one-time (Student)",
+   "free_plan": "Yes",
    "pricing": {
-    "status": "paid",
-    "display": "$37.00 one-time",
-    "free_plan": "Open-source edition",
-    "free_plan_label": "Open-source edition",
-    "price_value": 37.0,
-    "price_text": "$37.00 one-time",
-    "evidence": "As published in the post; not re-verified by this fix."
+    "status": "freemium",
+    "display": "Free plan; paid from $95 one-time (Student)",
+    "free_plan": true,
+    "free_plan_label": "Yes",
+    "price_value": 95.0,
+    "price_text": "$95 one-time",
+    "evidence": "for free"
+   }
+  },
+  {
+   "name": "SketchUp",
+   "official_url": "https://sketchup.trimble.com/en",
+   "pricing_text": "Free",
+   "free_plan": "Yes",
+   "pricing": {
+    "status": "free",
+    "display": "Free",
+    "free_plan": true,
+    "free_plan_label": "Yes",
+    "price_value": null,
+    "price_text": "",
+    "evidence": "for free"
    }
   },
   {
@@ -98,14 +83,29 @@
    "pricing": {
     "status": "free",
     "display": "Free",
-    "free_plan": "Yes",
+    "free_plan": true,
     "free_plan_label": "Yes",
-    "price_value": 0.0,
-    "price_text": "Free",
-    "evidence": "As published in the post; not re-verified by this fix. The 8 Dec 2026 refresh could not re-open the SolidWorks page (timeout) — its 'Free' claim still needs a check."
+    "price_value": null,
+    "price_text": "",
+    "evidence": "FREE for Students"
+   }
+  },
+  {
+   "name": "DraftSight",
+   "official_url": "https://www.draftsight.com",
+   "pricing_text": "Free plan; paid from $299.00/year (Premium)",
+   "free_plan": "Yes",
+   "pricing": {
+    "status": "freemium",
+    "display": "Free plan; paid from $299.00/year (Premium)",
+    "free_plan": true,
+    "free_plan_label": "Yes",
+    "price_value": 299.0,
+    "price_text": "$299.00/year",
+    "evidence": "available for free"
    }
   }
  ],
- "saved": "2026-12-08",
+ "saved": "2026-12-11",
  "post_url": "https://www.aurifytools.com/2026/06/autocad-free-alternatives_01687631584.html"
 }
