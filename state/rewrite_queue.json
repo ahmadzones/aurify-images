@@ -102,9 +102,9 @@
   "status": "pending"
  },
  "aurifytools.com/2026/06/tine-review_0927132709.html": {
-  "attempts": 2,
+  "attempts": 3,
   "url": "https://www.aurifytools.com/2026/06/tine-review_0927132709.html",
-  "last_attempt": "2026-12-04",
+  "last_attempt": "2026-12-11",
   "skip_reason": "official website not found or not verifiable",
   "reasons": [
    "first-person testing claims",
