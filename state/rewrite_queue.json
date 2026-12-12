@@ -132,10 +132,10 @@
   ]
  },
  "aurifytools.com/2026/06/persona-js-review.html": {
-  "attempts": 2,
+  "attempts": 3,
   "url": "https://www.aurifytools.com/2026/06/persona-js-review.html",
-  "last_attempt": "2026-12-05",
-  "skip_reason": "official website not found or not verifiable",
+  "last_attempt": "2026-12-12",
+  "skip_reason": "research failed: official page has too little readable text",
   "reasons": [
    "invented person or story",
    "old format (no 'Last checked' + 'Sources checked')"
@@ -154,10 +154,10 @@
   "status": "pending"
  },
  "aurifytools.com/2026/07/phonedeck-review.html": {
-  "attempts": 2,
+  "attempts": 3,
   "url": "https://www.aurifytools.com/2026/07/phonedeck-review.html",
-  "last_attempt": "2026-12-05",
-  "skip_reason": "official website not found or not verifiable",
+  "last_attempt": "2026-12-12",
+  "skip_reason": "research failed: official page has too little readable text",
   "reasons": [
    "first-person testing claims",
    "invented person or story",
