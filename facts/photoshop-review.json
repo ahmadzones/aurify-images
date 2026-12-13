@@ -2,15 +2,18 @@
  "kind": "guide",
  "tool": "Photoshop",
  "official_url": "https://www.adobe.com/products/photoshop.html",
- "checked_date": "November 30, 2026",
+ "checked_date": "December 13, 2026",
+ "evidence": "Adobe Creative Cloud plans page: Photoshop single app US$22.99/month, annual billed monthly; Photography plan (Photoshop + Lightroom, 1TB) US$19.99/month; Creat",
+ "source_url": "https://www.adobe.com/products/photoshop.html",
  "pricing": {
-  "status": "freemium",
-  "display": "Free plan; paid from US$9.99/month",
-  "free_plan": true,
-  "free_plan_label": "Yes",
-  "price_value": 9.99,
-  "price_text": "US$9.99/month"
+  "status": "paid",
+  "display": "US$22.99/month",
+  "free_plan": false,
+  "free_plan_label": "Free trial",
+  "price_value": 22.99,
+  "price_text": "US$22.99/month",
+  "evidence": "Adobe Creative Cloud plans page: Photoshop single app US$22.99/month, annual billed monthly; Photography plan (Photoshop + Lightroom, 1TB) US$19.99/month; Creat"
  },
- "saved": "2026-11-30",
+ "saved": "2026-12-13",
  "post_url": "https://www.aurifytools.com/2026/06/photoshop-review.html"
 }
