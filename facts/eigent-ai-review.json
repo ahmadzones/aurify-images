@@ -1,0 +1,19 @@
+{
+ "kind": "guide",
+ "tool": "Eigent AI",
+ "official_url": "https://www.eigent.ai",
+ "checked_date": "December 13, 2026",
+ "evidence": "for free",
+ "source_url": "https://www.eigent.ai",
+ "pricing": {
+  "status": "freemium",
+  "display": "Free plan; paid from $19.99/month (Plus)",
+  "free_plan": true,
+  "free_plan_label": "Yes",
+  "price_value": 19.99,
+  "price_text": "$19.99/month",
+  "evidence": "for free"
+ },
+ "saved": "2026-12-13",
+ "post_url": "https://www.aurifytools.com/2026/08/eigent-ai-review.html"
+}
