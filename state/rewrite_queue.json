@@ -166,10 +166,10 @@
   "status": "pending"
  },
  "aurifytools.com/2026/06/clear-cortex-review.html": {
-  "attempts": 2,
+  "attempts": 3,
   "url": "https://www.aurifytools.com/2026/06/clear-cortex-review.html",
-  "last_attempt": "2026-12-06",
-  "skip_reason": "official website not found or not verifiable",
+  "last_attempt": "2026-12-13",
+  "skip_reason": "research failed: official site could not be found or verified",
   "reasons": [
    "first-person testing claims",
    "old format (no 'Last checked' + 'Sources checked')"
