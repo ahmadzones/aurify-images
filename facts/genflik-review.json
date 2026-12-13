@@ -2,15 +2,18 @@
  "kind": "guide",
  "tool": "GenFlik",
  "official_url": "https://genflik.com",
- "checked_date": "November 28, 2026",
+ "checked_date": "December 13, 2026",
+ "evidence": "Free to Start $0",
+ "source_url": "https://genflik.com",
  "pricing": {
   "status": "freemium",
-  "display": "Free plan; paid from $15",
+  "display": "Free plan; paid from $15 (Starter)",
   "free_plan": true,
   "free_plan_label": "Yes",
   "price_value": 15.0,
-  "price_text": "$15"
+  "price_text": "$15",
+  "evidence": "Free to Start $0"
  },
- "saved": "2026-11-28",
+ "saved": "2026-12-13",
  "post_url": "https://www.aurifytools.com/2026/07/genflik-review.html"
 }
