@@ -2,15 +2,18 @@
  "kind": "guide",
  "tool": "HAQQ Legal AI on Mobile",
  "official_url": "https://www.haqq.ai",
- "checked_date": "November 23, 2026",
+ "checked_date": "December 13, 2026",
+ "evidence": "HAQQ official pricing page: Chat Starter $30/month (100 credits), Pro $100/month, Business $300/month; Free tier 20 credits forever; eFirm Boutique $25/user/mon",
+ "source_url": "https://www.haqq.ai",
  "pricing": {
-  "status": "freemium",
-  "display": "Free plan; paid from $0.31",
+  "status": "paid",
+  "display": "$30/month",
   "free_plan": true,
   "free_plan_label": "Yes",
-  "price_value": 0.31,
-  "price_text": "$0.31"
+  "price_value": 30.0,
+  "price_text": "$30/month",
+  "evidence": "HAQQ official pricing page: Chat Starter $30/month (100 credits), Pro $100/month, Business $300/month; Free tier 20 credits forever; eFirm Boutique $25/user/mon"
  },
- "saved": "2026-11-23",
+ "saved": "2026-12-13",
  "post_url": "https://www.aurifytools.com/2026/06/haqq-legal-ai-on-mobile-review.html"
 }
