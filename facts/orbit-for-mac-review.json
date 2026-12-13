@@ -2,15 +2,18 @@
  "kind": "guide",
  "tool": "Orbit for Mac",
  "official_url": "https://orbit.so",
- "checked_date": "November 28, 2026",
+ "checked_date": "December 13, 2026",
+ "evidence": "Free forever",
+ "source_url": "https://orbit.so",
  "pricing": {
-  "status": "freemium",
-  "display": "Free plan; paid from $10",
+  "status": "free",
+  "display": "Free (open-source)",
   "free_plan": true,
   "free_plan_label": "Yes",
-  "price_value": 10.0,
-  "price_text": "$10"
+  "price_value": null,
+  "price_text": "",
+  "evidence": "Free forever"
  },
- "saved": "2026-11-28",
+ "saved": "2026-12-13",
  "post_url": "https://www.aurifytools.com/2026/07/orbit-for-mac-review.html"
 }
