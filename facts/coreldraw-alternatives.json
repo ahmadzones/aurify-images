@@ -2,7 +2,7 @@
  "kind": "alternatives",
  "tool": "CorelDRAW",
  "official_url": "https://www.coreldraw.com/en/product/coreldraw/",
- "checked_date": "December 8, 2026",
+ "checked_date": "December 14, 2026",
  "evidence": "Corel official announcement 2026-09-15: Subscription $269/year; one-time purchase $549.",
  "source_url": "https://www.coreldraw.com/en/product/coreldraw/",
  "main_pricing": {
@@ -15,21 +15,6 @@
   "evidence": "Corel official announcement 2026-09-15: Subscription $269/year; one-time purchase $549."
  },
  "alternatives": [
-  {
-   "name": "Adobe Illustrator",
-   "official_url": "https://www.adobe.com/products/illustrator.html",
-   "pricing_text": "US$22.99/month",
-   "free_plan": "Free trial",
-   "pricing": {
-    "status": "paid",
-    "display": "US$22.99/month",
-    "free_plan": false,
-    "free_plan_label": "Free trial",
-    "price_value": 22.99,
-    "price_text": "US$22.99/month",
-    "evidence": "Adobe Illustrator product page: Illustrator US$22.99/mo, annual billed monthly; 7-day free trial, then US$22.99/mo. Regular single-app price (a first-year promo"
-   }
-  },
   {
    "name": "Inkscape",
    "official_url": "https://inkscape.org",
@@ -63,15 +48,15 @@
   {
    "name": "Vectr",
    "official_url": "https://vectr.com",
-   "pricing_text": "Free",
+   "pricing_text": "Free plan; paid from $3.99 one-time (Vectr)",
    "free_plan": "Yes",
    "pricing": {
-    "status": "free",
-    "display": "Free",
+    "status": "freemium",
+    "display": "Free plan; paid from $3.99 one-time (Vectr)",
     "free_plan": true,
     "free_plan_label": "Yes",
-    "price_value": null,
-    "price_text": "",
+    "price_value": 3.99,
+    "price_text": "$3.99 one-time",
     "evidence": "free to use"
    }
   },
@@ -104,8 +89,23 @@
     "price_text": "$12/month",
     "evidence": "Free plan"
    }
+  },
+  {
+   "name": "Linearity Curve",
+   "official_url": "https://www.linearity.io",
+   "pricing_text": "Free",
+   "free_plan": "Yes",
+   "pricing": {
+    "status": "free",
+    "display": "Free",
+    "free_plan": true,
+    "free_plan_label": "Yes",
+    "price_value": null,
+    "price_text": "",
+    "evidence": "Free plan"
+   }
   }
  ],
- "saved": "2026-12-08",
+ "saved": "2026-12-14",
  "post_url": "https://www.aurifytools.com/2026/11/coreldraw-alternatives.html"
 }
