@@ -2,7 +2,7 @@
  "kind": "alternatives",
  "tool": "AutoCAD",
  "official_url": "https://www.autodesk.com/products/autocad/overview",
- "checked_date": "December 11, 2026",
+ "checked_date": "December 14, 2026",
  "evidence": "Autodesk official buy page FAQ: monthly subscription $260, annual subscription $2,095; $175/month is only the annual-billed equivalent; no general free plan, 30",
  "source_url": "https://www.autodesk.com/products/autocad/overview",
  "main_pricing": {
@@ -27,7 +27,7 @@
     "free_plan_label": "Yes",
     "price_value": null,
     "price_text": "",
-    "evidence": "free and open-source"
+    "evidence": "Free to use"
    }
   },
   {
@@ -36,58 +36,43 @@
    "pricing_text": "Free (open-source)",
    "free_plan": "Yes",
    "pricing": {
-    "status": "free",
+    "status": "open_source",
     "display": "Free (open-source)",
     "free_plan": true,
     "free_plan_label": "Yes",
     "price_value": null,
     "price_text": "",
-    "evidence": "Free Open Source"
+    "evidence": "Open Source"
    }
   },
   {
    "name": "Rhino 3D",
    "official_url": "https://www.rhino3d.com",
-   "pricing_text": "Free plan; paid from $95 one-time (Student)",
+   "pricing_text": "Free",
    "free_plan": "Yes",
    "pricing": {
-    "status": "freemium",
-    "display": "Free plan; paid from $95 one-time (Student)",
+    "status": "free",
+    "display": "Free",
     "free_plan": true,
     "free_plan_label": "Yes",
-    "price_value": 95.0,
-    "price_text": "$95 one-time",
+    "price_value": null,
+    "price_text": "",
     "evidence": "for free"
    }
   },
   {
    "name": "SketchUp",
    "official_url": "https://sketchup.trimble.com/en",
-   "pricing_text": "Free",
+   "pricing_text": "Free plan; paid from $30/year per user (Network Lab Licensing)",
    "free_plan": "Yes",
    "pricing": {
-    "status": "free",
-    "display": "Free",
+    "status": "freemium",
+    "display": "Free plan; paid from $30/year per user (Network Lab Licensing)",
     "free_plan": true,
     "free_plan_label": "Yes",
-    "price_value": null,
-    "price_text": "",
+    "price_value": 30.0,
+    "price_text": "$30/year per user",
     "evidence": "for free"
-   }
-  },
-  {
-   "name": "SolidWorks",
-   "official_url": "https://www.solidworks.com",
-   "pricing_text": "Free",
-   "free_plan": "Yes",
-   "pricing": {
-    "status": "free",
-    "display": "Free",
-    "free_plan": true,
-    "free_plan_label": "Yes",
-    "price_value": null,
-    "price_text": "",
-    "evidence": "FREE for Students"
    }
   },
   {
@@ -104,8 +89,23 @@
     "price_text": "$299.00/year",
     "evidence": "available for free"
    }
+  },
+  {
+   "name": "BricsCAD",
+   "official_url": "https://bricscad.octave.com",
+   "pricing_text": "Free",
+   "free_plan": "Yes",
+   "pricing": {
+    "status": "free",
+    "display": "Free",
+    "free_plan": true,
+    "free_plan_label": "Yes",
+    "price_value": null,
+    "price_text": "",
+    "evidence": "free of charge"
+   }
   }
  ],
- "saved": "2026-12-11",
+ "saved": "2026-12-14",
  "post_url": "https://www.aurifytools.com/2026/06/autocad-free-alternatives_01687631584.html"
 }
