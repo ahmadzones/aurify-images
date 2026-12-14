@@ -2,32 +2,32 @@
  "kind": "alternatives",
  "tool": "Microsoft Word",
  "official_url": "https://www.microsoft.com/en-us/microsoft-365/word",
- "checked_date": "December 11, 2026",
+ "checked_date": "December 14, 2026",
  "evidence": "Free version",
  "source_url": "https://www.microsoft.com/en-us/microsoft-365/word",
  "main_pricing": {
   "status": "freemium",
-  "display": "Free plan; paid from $5.40/month (Business)",
+  "display": "Free plan; paid from $6.99/month (Family)",
   "free_plan": true,
   "free_plan_label": "Yes",
-  "price_value": 5.4,
-  "price_text": "$5.40/month",
+  "price_value": 6.99,
+  "price_text": "$6.99/month",
   "evidence": "Free version"
  },
  "alternatives": [
   {
    "name": "Google Docs",
    "official_url": "https://workspace.google.com/products/docs/",
-   "pricing_text": "Free plan; paid from $7/month per user (Starter)",
-   "free_plan": "Yes",
+   "pricing_text": "$7/month per user",
+   "free_plan": "Not listed",
    "pricing": {
-    "status": "freemium",
-    "display": "Free plan; paid from $7/month per user (Starter)",
-    "free_plan": true,
-    "free_plan_label": "Yes",
+    "status": "paid",
+    "display": "$7/month per user",
+    "free_plan": false,
+    "free_plan_label": "Not listed",
     "price_value": 7.0,
     "price_text": "$7/month per user",
-    "evidence": "for free"
+    "evidence": "$7 ** / user per month Try now No cost for 14 days Starter includes: 30"
    }
   },
   {
@@ -63,31 +63,31 @@
   {
    "name": "Obsidian",
    "official_url": "https://obsidian.md",
-   "pricing_text": "$25 one-time",
+   "pricing_text": "$50/year per user",
    "free_plan": "Not listed",
    "pricing": {
     "status": "paid",
-    "display": "$25 one-time",
+    "display": "$50/year per user",
     "free_plan": false,
     "free_plan_label": "Not listed",
-    "price_value": 25.0,
-    "price_text": "$25 one-time",
-    "evidence": "Catalyst $25 USD One-time payment Support Obsidian Learn more Early access to beta"
+    "price_value": 50.0,
+    "price_text": "$50/year per user",
+    "evidence": "ccess to beta versions Community badges Exclusive channels Commercial $50 USD Per user, per year Support Obsidian Learn more Support developmen"
    }
   },
   {
    "name": "LaTeX (Overleaf)",
    "official_url": "https://www.overleaf.com",
-   "pricing_text": "Free plan; paid from $8.25/month (Student)",
+   "pricing_text": "Free plan; paid from $13/month (Standard)",
    "free_plan": "Yes",
    "pricing": {
     "status": "freemium",
-    "display": "Free plan; paid from $8.25/month (Student)",
+    "display": "Free plan; paid from $13/month (Standard)",
     "free_plan": true,
     "free_plan_label": "Yes",
-    "price_value": 8.25,
-    "price_text": "$8.25/month",
-    "evidence": "Free $0 /month $0"
+    "price_value": 13.0,
+    "price_text": "$13/month",
+    "evidence": "free plan"
    }
   },
   {
@@ -106,6 +106,6 @@
    }
   }
  ],
- "saved": "2026-12-11",
+ "saved": "2026-12-14",
  "post_url": "https://www.aurifytools.com/2026/06/microsoft-word-free-alternatives.html"
 }
