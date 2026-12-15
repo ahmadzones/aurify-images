@@ -30,5 +30,11 @@
   "indexed": 30,
   "blocked": 3,
   "crawled_not_indexed": 1
+ },
+ "2026-12-15": {
+  "discovered": 1,
+  "indexed": 15,
+  "redirect": 5,
+  "blocked": 1
  }
 }
