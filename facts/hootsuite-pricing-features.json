@@ -1,0 +1,19 @@
+{
+ "kind": "guide",
+ "tool": "Hootsuite",
+ "official_url": "https://www.hootsuite.com",
+ "checked_date": "December 16, 2026",
+ "evidence": "es by plans Legend Included with plan Not included in plan Essentials $ 69 per user/month, billed annually per user/mo*, billed annually Free 14",
+ "source_url": "https://www.hootsuite.com",
+ "pricing": {
+  "status": "paid",
+  "display": "$69/month per user",
+  "free_plan": false,
+  "free_plan_label": "Free trial",
+  "price_value": 69.0,
+  "price_text": "$69/month per user",
+  "evidence": "es by plans Legend Included with plan Not included in plan Essentials $ 69 per user/month, billed annually per user/mo*, billed annually Free 14"
+ },
+ "saved": "2026-12-16",
+ "post_url": "https://www.aurifytools.com/2026/12/hootsuite-pricing-features.html"
+}
