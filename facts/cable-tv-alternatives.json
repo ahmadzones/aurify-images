@@ -1,0 +1,103 @@
+{
+ "kind": "alternatives",
+ "tool": "Cable TV",
+ "official_url": "",
+ "checked_date": "December 16, 2026",
+ "evidence": "",
+ "source_url": "",
+ "main_pricing": null,
+ "alternatives": [
+  {
+   "name": "Netflix",
+   "official_url": "https://www.netflix.com",
+   "pricing_text": "$8.99/month",
+   "free_plan": "Not listed",
+   "pricing": {
+    "status": "paid",
+    "display": "$8.99/month",
+    "free_plan": false,
+    "free_plan_label": "Not listed",
+    "price_value": 8.99,
+    "price_text": "$8.99/month",
+    "evidence": "ith you Netflix spatial audio Pricing (US Dollar) Standard with ads : $8.99 / month Standard :"
+   }
+  },
+  {
+   "name": "Pluto TV",
+   "official_url": "https://pluto.tv",
+   "pricing_text": "Free",
+   "free_plan": "Yes",
+   "pricing": {
+    "status": "free",
+    "display": "Free",
+    "free_plan": true,
+    "free_plan_label": "Yes",
+    "price_value": null,
+    "price_text": "",
+    "evidence": "completely free"
+   }
+  },
+  {
+   "name": "Kodi",
+   "official_url": "https://kodi.tv",
+   "pricing_text": "Free (open-source)",
+   "free_plan": "Yes",
+   "pricing": {
+    "status": "open_source",
+    "display": "Free (open-source)",
+    "free_plan": true,
+    "free_plan_label": "Yes",
+    "price_value": null,
+    "price_text": "",
+    "evidence": "open source"
+   }
+  },
+  {
+   "name": "Amazon Prime Video",
+   "official_url": "https://www.amazon.com/b/",
+   "pricing_text": "$1.68",
+   "free_plan": "Not listed",
+   "pricing": {
+    "status": "paid",
+    "display": "$1.68",
+    "free_plan": false,
+    "free_plan_label": "Not listed",
+    "price_value": 1.68,
+    "price_text": "$1.68",
+    "evidence": "Wraps for Home Travel Gym Yoga Spa, Women Essentials Must Haves, Blue $1.68"
+   }
+  },
+  {
+   "name": "Disney+",
+   "official_url": "https://www.disneyplus.com",
+   "pricing_text": "$11.99/month",
+   "free_plan": "Free trial",
+   "pricing": {
+    "status": "paid",
+    "display": "$11.99/month",
+    "free_plan": false,
+    "free_plan_label": "Free trial",
+    "price_value": 11.99,
+    "price_text": "$11.99/month",
+    "evidence": "/month or $11.99 /month for the first 6 months.*** Disney+, Hulu Bundle Premium for"
+   }
+  },
+  {
+   "name": "Hulu",
+   "official_url": "https://www.hulu.com/welcome",
+   "pricing_text": "$6.49/month",
+   "free_plan": "Free trial",
+   "pricing": {
+    "status": "paid",
+    "display": "$6.49/month",
+    "free_plan": false,
+    "free_plan_label": "Free trial",
+    "price_value": 6.49,
+    "price_text": "$6.49/month",
+    "evidence": "Hulu Student Bundle Students: Get Disney+ and Hulu for [amount]/month $6.49/month Click GET THIS DEAL to create your account, quickly verify your"
+   }
+  }
+ ],
+ "saved": "2026-12-16",
+ "post_url": "https://www.aurifytools.com/2026/12/cable-tv-alternatives.html"
+}
